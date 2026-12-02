@@ -1,128 +1,156 @@
-# python-ai-ml-internship
-Python fundamentals and hands-on programming tasks for AI/ML internship training.
-# Python AI/ML Internship – Hands-on Tasks
+# Python, FastAPI & AI/ML – 30 Days Internship
 
-## Description
+## 🚀 About This Repository
 
-This repository contains Python fundamentals and hands-on programming exercises completed as part of AI/ML internship training.
+This repository documents my 30-day learning journey focused on **Python Programming, FastAPI, Data Science, Machine Learning, Deep Learning, Generative AI and Retrieval-Augmented Generation (RAG).**
 
-The project focuses on developing basic Python programming skills, understanding Git and GitHub workflows, managing Python environments, and implementing simple mathematical applications.
-## Day1
-## Tasks Completed
+During this internship, I will work on practical tasks, hands-on exercises, mini-projects and a final capstone project to develop my technical and problem-solving skills.
 
-### Task 1: GitHub Repository
-- Created a GitHub repository named `python-ai-ml-internship`.
-- Added README.md and Python .gitignore.
-- Cloned the repository to the local system.
-- Maintained at least three Git commits.
+The goal is to gain practical experience in developing AI-powered applications and deploying machine learning models using Python.
 
-### Task 2: Python Environment Setup
-- Created a Python virtual environment using `venv`.
-- Installed the requests library.
-- Saved dependencies in requirements.txt.
+## 🎯 Internship Objectives
 
-### Task 3: Hello Program
-- Accepted the user's name and birth year.
-- Displayed a greeting using Python f-strings.
+- Strengthen Python programming fundamentals.
+- Learn data manipulation and exploratory data analysis.
+- Develop REST APIs using FastAPI.
+- Understand databases and API security.
+- Build and evaluate Machine Learning models.
+- Explore NLP and Deep Learning.
+- Develop AI applications using LLM APIs.
+- Understand Prompt Engineering, Embeddings and RAG.
+- Build, test and document an end-to-end AI application.
 
-### Task 4: Calculator
-Implemented a calculator supporting:
-- Addition (+)
-- Subtraction (-)
-- Multiplication (*)
-- Division (/)
-- Floor Division (//)
-- Modulus (%)
-- Exponentiation (**)
+## 📅 30-Day Learning Roadmap
 
-Results are formatted to two decimal places where applicable.
+| Phase | Days | Topics |
+|---|---|---|
+| Phase 1 | 1–7 | Python Fundamentals, OOP, Git & GitHub |
+| Phase 2 | 8–11 | NumPy, Pandas, Data Cleaning & EDA |
+| Phase 3 | 12–16 | FastAPI, REST APIs, SQL & Authentication |
+| Phase 4 | 17–22 | Machine Learning, Model Training & Deployment |
+| Phase 5 | 23–24 | NLP, Neural Networks & Deep Learning |
+| Phase 6 | 25–28 | Generative AI, LLMs, Prompt Engineering & RAG |
+| Phase 7 | 29–30 | Capstone Development, Docker & Deployment |
 
-### Task 5: Unit Converter
-Implemented conversions for:
-- Kilometers to Miles
-- Celsius to Fahrenheit
-- Kilograms to Pounds
+## 🛠️ Technologies & Tools
 
-### Task 6: Simple Interest and EMI Calculator
-- Calculates simple interest using principal, rate and time.
-- Calculates monthly loan EMI using the loan amount, annual interest rate and loan period.
-- Displays formatted financial results.
+**Programming**
+- Python 3.10+
+- SQL
 
-### Stretch Task: Debugging
-- Used the VS Code debugger to identify and fix errors in a Python script.
-- Documented three errors and their corrections.
+**Backend Development**
+- FastAPI
+- REST APIs
+- Pydantic
+- Uvicorn
 
-## Project Structure
+**Data Science & Machine Learning**
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+**AI & Generative AI**
+- TensorFlow / PyTorch
+- NLP
+- Hugging Face
+- Gemini / LLM APIs
+- Embeddings
+- FAISS / ChromaDB
+- Retrieval-Augmented Generation (RAG)
+
+**Database & Tools**
+- SQLite
+- SQLAlchemy
+- Git & GitHub
+- VS Code
+- Jupyter Notebook
+- Postman
+- Docker
+
+## 📂 Repository Structure
 
 ```text
 python-ai-ml-internship/
 │
-├── tasks/
-│   ├── hello.py
-│   ├── calculator.py
-│   ├── unit_converter.py
-│   └── interest_emi.py
+├── day01/          # Python setup and basics
+├── day02/          # Strings and conditions
+├── day03/          # Loops and collections
+├── day04/          # Dictionaries and functions
+├── day05/          # Object-oriented programming
+├── day06/          # Files and exception handling
+├── day07/          # Python mini project
 │
-├── README.md
+├── day08-11/       # Data Science and EDA
+├── day12-16/       # FastAPI and databases
+├── day17-22/       # Machine Learning
+├── day23-24/       # NLP and Deep Learning
+├── day25-28/       # Generative AI and RAG
+│
+├── capstone/       # Final capstone project
+│
 ├── requirements.txt
-└── .gitignore
+├── .gitignore
+└── README.md
 ```
 
-## Technologies Used
+*The folder structure will be updated as the internship progresses.*
 
-- Python
-- Visual Studio Code
-- Git
-- GitHub
-- Requests Library
+## 💻 Hands-on Projects
 
-## Installation and Execution
+Throughout the internship, I plan to work on:
 
-1. Clone the repository:
+1. Python CLI Student Management System.
+2. Data Analysis and Exploratory Data Analysis.
+3. Database-backed REST API using FastAPI.
+4. Machine Learning prediction API.
+5. NLP text classification application.
+6. LLM-powered AI chatbot.
+7. Document Question Answering system using RAG.
+8. Final integrated AI/ML capstone project.
 
-```bash
-git clone https://github.com/YOUR_USERNAME/python-ai-ml-internship.git
-```
+## 🏆 Expected Final Outcomes
 
-2. Navigate to the project directory:
+By the end of the internship, I aim to:
 
-```bash
-cd python-ai-ml-internship
-```
+- Develop a strong foundation in Python and Machine Learning.
+- Build and test REST APIs using FastAPI.
+- Train and deploy ML models.
+- Develop an LLM-powered chatbot with conversation history.
+- Implement a RAG-based document question-answering system.
+- Understand Docker and application deployment.
+- Complete a capstone project and document it on GitHub.
 
-3. Create and activate the virtual environment:
+## 📈 Progress Tracking
 
-```bash
-python -m venv venv
-venv\Scripts\activate
-```
+This repository will be updated regularly with daily coding exercises, implementations, notebooks, project work and learning outcomes.
 
-4. Install dependencies:
+| Milestone | Status |
+|---|---|
+| Python Fundamentals | ⏳ Upcoming |
+| Data Science & EDA | ⏳ Upcoming |
+| FastAPI Development | ⏳ Upcoming |
+| Machine Learning | ⏳ Upcoming |
+| NLP & Deep Learning | ⏳ Upcoming |
+| Generative AI & RAG | ⏳ Upcoming |
+| Capstone Project | ⏳ Upcoming |
 
-```bash
-pip install -r requirements.txt
-```
+## 👨‍💻 Learning Approach
 
-5. Run any Python program:
+Each day will include:
+- Concept learning and understanding.
+- Guided coding practice.
+- Hands-on implementation tasks.
+- Documentation and GitHub commits.
+- Self-assessment and mentor feedback.
 
-```bash
-python tasks/hello.py
-```
+## 📌 Note
 
-Replace `hello.py` with the program you want to execute.
+This repository is intended to document my learning progress throughout the 30-day internship. Projects, code and documentation will be added progressively as I complete each phase.
 
-## Learning Outcomes
+---
 
-- Understanding Python fundamentals.
-- Working with variables, operators, input and output.
-- Using f-strings for formatted output.
-- Creating and managing virtual environments.
-- Installing Python packages.
-- Understanding Git and GitHub version control.
-- Debugging Python programs using VS Code.
+**30 Days | Python | FastAPI | Machine Learning | Generative AI**
 
-## Author
-
-Samuel
-
-AI & ML Internship Training – 2026
+*Learning by building, one day at a time.* 🚀
