@@ -1,0 +1,37 @@
+DAY 07 — TASK 7: GIT FEATURE BRANCH, PULL REQUEST AND MERGE
+
+Run these commands in the VS Code terminal from your Git project folder.
+
+1. Check current branch and changes:
+   git status
+
+2. Get the latest code:
+   git pull
+
+3. Create and switch to a feature branch:
+   git switch -c feature/student-management
+
+4. Add and commit your work:
+   git add .
+   git commit -m "Add student management system"
+
+5. Push the feature branch to GitHub:
+   git push -u origin feature/student-management
+
+6. Open your GitHub repository in a browser.
+   Select "Compare & pull request".
+   Add a title and description, then create the pull request.
+
+7. Review the changes and click "Merge pull request".
+   Confirm the merge.
+
+8. Return to VS Code and update the main branch:
+   git switch main
+   git pull
+
+9. Optional: delete the local feature branch:
+   git branch -d feature/student-management
+
+NOTE:
+- If your default branch is named master, use master instead of main.
+- Task 7 is a Git/GitHub workflow, not a Python program.

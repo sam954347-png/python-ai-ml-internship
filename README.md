@@ -128,7 +128,7 @@ This repository will be updated regularly with daily coding exercises, implement
 
 | Milestone | Status |
 |---|---|
-| Python Fundamentals | ⏳ Upcoming |
+| Python Fundamentals | Done  |
 | Data Science & EDA | ⏳ Upcoming |
 | FastAPI Development | ⏳ Upcoming |
 | Machine Learning | ⏳ Upcoming |
