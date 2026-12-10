@@ -1,0 +1,21 @@
+ student_id ,name,department,gender,age,marks,attendance,admission_date,city
+S001,  arun ,cse,M,20,85,92,2024-06-10,Chennai
+S002,PRIYA,CSE ,Female,21,95,96,10/06/2024,chennai
+S003,Kumar,it,male,twenty,72,78,2024/06/12,Coimbatore
+S004,Meena ,ECE,F,22,,88,2024-06-13,Madurai
+S005,Ravi,cse,M,19,68,65,2024-06-14,Chennai
+S006,Divya,IT,female,23,89,91,14-06-2024,Trichy
+S007,Sanjay,ece ,Male,21,74,72,2024-06-15,Coimbatore
+S008,Anitha,CSE,F,20,78,84,2024-06-16,Chennai
+S009,Vijay,IT,M,200,60,55,2024-06-17,Salem
+S010,Nila,ECE,female,22,97,98,2024-06-18,Madurai
+S011,  arun ,cse,M,20,85,92,2024-06-10,Chennai
+S012,Farah,CSE,F,21,105,89,2024-06-19,Chennai
+S013,Gokul,IT,M,20,66,150,2024-06-20,Trichy
+S014,Hari,ECE,M,22,81,,2024-06-21,Madurai
+S015,Lakshmi,IT,F,19,79,87,not-a-date,Salem
+S016,Manoj, CSE,Male,21, 83 ,90,2024-06-23, Chennai 
+S017,Sara,ECE,Female,20,91,94,2024-06-24,Coimbatore
+S018,John,IT,M,18,58,70,2024-06-25,Salem
+S019,Kavya,CSE,F,22,88,93,2024-06-26,Chennai
+S020,Bala,ECE,M,21,76,82,2024-06-27,Madurai
